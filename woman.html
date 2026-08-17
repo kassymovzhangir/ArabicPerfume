@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AttarLab</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="script.js"></script>
+    <script src="subscribe.js"></script>
+</head>
+<body>
+    <div class="header">
+    <div class="logo">
+        <h1 style="color:#FFD700;font-size:42px;">AttarLab</h1>
+    </div>  
+    <nav>
+        <ul>
+            <a href="#text"><li>Главная</li></a>
+            <a href="#catalog"><li>Каталог</li></a>
+            <a href=#countries><li>Страны</li></a>
+            <a href="#about"><li>О нас</li></a>
+        <a href="#about"><li>Преимущества</li></a>
+         <a href="#contacts"><li>Контакты</li></a>
+        <i class="fa-solid fa-cart-shopping" style="color:white;font-size:23px" onclick="OpenWindow()"></i>
+        </ul>
+    </nav>
+    </div>
+     <div class="cartproduct"  id="openWindow">
+        <div class="closeWindow" style="display:flex;justify-content:left;float: left;">
+            <button class="close" onclick="CloseWindow()">Закрыть</button>
+        </div>
+        <h2>Ваша корзина</h2>
+        <h3><span id="count">0</span></h3>
+        <button onclick="OpenOrder()" class="openorder">Оформить заказ</button>
+        <div class="confirmation" id="confirmation"style="display:none;justify-content:center;align-items:center;flex-direction:column;padding:19px;gap:14px;">
+            <input type="text" placeholder="Введите имя" id="name">
+            <input type="email" placeholder="Введите email" id="email">
+            <input type="email" placeholder="Повторите email" id="emailsecond">
+            <input type="tel" placeholder="Телефон" id="telephone">
+            <button class="openorder"onclick="MakeOrder()" >Подтвердить заказ</button>
+        </div>  
+    </div>
+    <main>
+        <div class="text" id="text">
+            <h1 style="color:goldenrod;font-size:57px;width:680px">Арабкие ароматы <br>
+            на каждый день</h1>
+            <p style="color:white;font-size:26px;">Откройте для себя роскошь восточной парфюмерии. <br>Натуральные масла. Стойкие ароматы. Оригинальное качество.</p>
+            <button  class="calalog-perfume" onclick="window.location.href='#catalog'">Смотреть каталог</button>
+        </div>
+    </main>
+    <h1 style="text-align:center;font-size:47px">Рекомендуемые духи</h1>
+    <div class="blocks">    
+        <a href="index.html"><div class="blocks-perfume"style="color:black">
+            Все
+        </div></a>
+        <a href="man.html"><div class="blocks-perfume"style="color:black">
+            Мужские
+        </div></a>
+        <a href="woman.html"><div class="blocks-perfume" style="background:black;color:white">
+            Женские
+        </div></a>
+        <a href="unisex.html"><div class="blocks-perfume"style=";color:black">
+            Унисекс
+        </div></a>
+    </div><br><br>
+    <section id="catalog">
+        <div class="perfume">
+            <img style="width:90%;height:357px"src="https://m.media-amazon.com/images/I/81TC6zuyi2L._AC_UF1000,1000_QL80_.jpg"alt="perfume">
+            <h1>Hirfan</h1>
+            <h2>13 275 ₸</h2>
+            <h2  style="color:gold">★★★★★</h2> 
+            <div class="button">
+                <button class="add" onclick="AddtoCard('Hirfan',13275)">Добавить в корзину</button>
+            </div>
+        </div>
+        <div class="perfume">
+            <img style="width:90%;height:357px"src="https://de-parfum.ru/upload/iblock/1af/1aff7766e90e11c54ea8df04b1c36c89.jpg"alt="perfume">
+            <h1>Al Raykhan</h1>
+            <h2>33 950 ₸</h2>
+            <h2  style="color:gold">★★★★★</h2> 
+            <div class="button">
+                <button class="add" onclick="AddtoCard('Al Raykhan',33950)">Добавить в корзину</button>
+            </div>
+        </div><div class="perfume">
+            <img style="width:90%;height:357px"src="https://aromacode.ru/wa-data/public/shop/products/31/09/20931/images/67076/67076.970x0.jpg"alt="perfume">
+            <h1>Yara</h1>
+            <h2>15 000 ₸</h2>
+            <h2  style="color:gold">★★★★★</h2>
+            <div class="button">
+                <button class="add" onclick="AddtoCard('Yara',15000)">Добавить в корзину</button>
+            </div>  
+        </div>  
+    </section><br><br>
+    <section>
+        <div class="perfume">
+            <img style="width:90%;height:355px"src="https://de-parfum.ru/upload/iblock/18d/6aprf0rbodrbb3ii4fmuomkuwuocwm7i/Lattafa_Thuraya.jpg">
+            <h1>Thuraya</h1>   
+            <h2> 13 000 ₸</h2>  
+            <h2  style="color:gold">★★★★★</h2>
+            <div class="button">
+                <button class="add" onclick="AddtoCard('Thuraya',13000)">Добавить в корзину</button>
+            </div> 
+        </div>
+        <div class="perfume">
+            <img style="width:90%;height:355px"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDwmUTDOvAY6SDQ1-Si1sYJbXox0mrksN0HTKlX-8d1ihJcJa9TKBZyPb-&s=10"alt="perfume">
+            <h1>Haya</h1>
+            <h2>21 000 ₸</h2>
+            <h2 style="color:gold">★★★★★</h2>
+            <div class="button">
+                <button class="add">Добавить в корзину</button>
+            </div>
+        </div>
+        <div class="perfume">
+            <img style="width:90%;height:355px"src="https://pure-parfum.com.ua/image/catalog/%D0%9F%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B8/Gulf%20Orchid/22983-Layla-Gulf%20Orchid-500-01.jpg">
+            <h1>Layla</h1>
+            <h2>19 000 ₸</h2>
+            <h2 style="color:gold">★★★★★</h2>
+            <div class="button">
+                <button class="add">Добавить в корзину</button>
+            </div>
+        </div>
+    </section><br><br>
+    <div class="discount">
+        <div class="info">
+            <h1>Скидка до 20% на избранные ароматы</h1>
+            <h1>Специальные цены на восточную парфюмерию</h1>
+            <h1>Выберите свой восточный аромат по специальной цене.</h1>
+        </div>
+        <div class="button">
+        <button class="discount-choose" onclick="window.location.href='#catalog'">Смотреть скидку</button>
+        </div>
+    </div>
+    <div class="main" id="about">
+        <div class="image">
+            <img  style="height:467px;width:445px;"src="https://mir-vostoka.kz/image/cache/catalog/parfyumernaya-voda-asad-elixir-ot-lattafa-100-ml-268x285.jpg">
+        </div> 
+        <div class="about">
+            <h1 style="font-size:35px;text-align: center;color:gold">О Нас</h1>
+            <h3 style="font-size:35px;text-align: center; color:white">AttarLab — восточная парфюмерия с особым характером</h3>
+            <h3 style="font-size:25px;text-align: center;color:white;width:1200px">Мы предлагаем оригинальные восточные ароматы, созданные для тех,
+        кто ценит качество, стойкость и уникальные композиции.
+        В нашем каталоге представлены мужские, женские и унисекс ароматы
+        на любой вкус.</h3>
+        <h3 style="font-size:25px;text-align: center;width:1200px;color:white">В каталоге AttarLab вы найдете мужские, женские и унисекс ароматы
+    на любой вкус — от лёгких и свежих композиций до насыщенных,
+    глубоких и восточных ароматов. Мы стремимся сделать выбор парфюмерии
+    простым и удобным, предлагая разнообразный ассортимент и доступные цены.</h3>
+        </div>
+    </div>
+    <div class="countries" id="countries">
+        <h1 style="text-align:center;font-size:42px">🌍 Страны, из которых представлены ароматы</h1>
+        <div class="flags-countries">
+        <div class="flags">
+           <img style="height:190px;width:375px"src="https://microless.com/cdn/products/53c96e7c112f80ba08d95c5bf40769a3-hi.jpg"> 
+           <h1 style="text-align: center;">ОАЭ</h1>
+           <h2 style="width:355px;text-align: center;">Страна, где восточная культура сочетается с современным стилем жизни.</h2>        
+        </div>
+        <div class="flags">
+           <img style="height:190px;width:375px"src="https://media.istockphoto.com/id/2214361066/ru/%D0%B2%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F/%D1%84%D0%BB%D0%B0%D0%B3-%D1%81%D0%B0%D1%83%D0%B4%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B9-%D0%B0%D1%80%D0%B0%D0%B2%D0%B8%D0%B8-%D0%B2%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BD%D1%8B%D0%B9-%D1%80%D0%B0%D0%B7%D0%B2%D0%B5%D0%B2%D0%B0%D1%8E%D1%89%D0%B8%D0%B9%D1%81%D1%8F-%D1%84%D0%BE%D0%BD-%D1%84%D0%BB%D0%B0%D0%B3%D0%B0-%D0%B2%D1%8B%D1%81%D0%BE%D0%BA%D0%BE%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.jpg?s=612x612&w=0&k=20&c=xysVTRtdHZfsegM1LpARqkPW2i12UPcnYvS0lc9BPFo=">
+           <h1 style="text-align: center;">Саудовская аравия</h1>
+           <h2 style="width:355px;text-align: center;">Богатое культурное наследие и древние арабские традиции.</h2>
+        </div>
+        <div class="flags">
+           <img style="height:190px;width:375px"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJP-PE5TDTjfjhyim5iMowvN-pWhmF6d7CvKx-n2BdEXfV24GcnEn_aQg&s=10">
+           <h1 style="text-align:center">Турция</h1>
+           <h2 style="width:355px;text-align: center;">Уникальное сочетание европейской и восточной культуры.</h2>
+        </div>
+        <div class="flags">
+           <img style="height:190px;width:375px"src="https://st3.depositphotos.com/1252160/12787/i/450/depositphotos_127872182-stock-photo-flag-of-qatar.jpg">
+           <h1 style="text-align:center">Катар</h1>
+           <h2 style="width:355px;text-align: center;">Роскошные композиции и традиции арабской парфюмерии.</h2>
+        </div>
+    </div>  
+    <div class="form-news">
+    <form>
+            <div class="substraction">
+            <h4 style="font-size:23px;color:white">Подпишитесь на новости</h4>
+            <p style="font-size:23px;color:white">Узнавайте первыми о новых коллекциях.</p>
+            </div>
+        <input type="email" placeholder="Напишите email"id="emailwork"class="email">
+        <input type="button" value="Подписаться"class="button-subscribe" onclick="subscribe()">
+    </form>
+    </div><br>
+    <footer>
+        <div class="footer" id="contacts">
+            <h1 style="color:white;text-align: center;">Конакты</h1>
+            <h3 style="color:white;text-align: center;font-size:27px;">📍 Алматы, Казахстан</h3>
+            <a href="tel:8 777 298 96 01"><p style="text-align: center;font-size:25px;color:white">📞 8 777 298 96 01</p></a>
+            <a href="mailto: info@AttarLab.kz"><p style="color:white;text-align: center;font-size:27px;">✉ info@AttarLab.kz</p></a>
+            <p style="color:white;text-align: center;font-size:27px;">Пн–Сб: 09:00–21:00</p>
+            <h1 style="color:white;font-size:25px;text-align: center;">© 2026 AttarLab. Все права защищены. </h1>        
+        </div>  
+    </footer>
+    </body>
+</html>

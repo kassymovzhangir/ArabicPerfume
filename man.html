@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AttarLab</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="header">
+    <div class="logo">
+        <h1 style="color:#FFD700;font-size:42px;">AttarLab</h1>
+    </div>  
+    <nav>
+        <ul>
+            <a href="#text"><li>Главная</li></a>
+            <a href="#catalog"><li>Каталог</li></a>
+            <a href=#countries><li>Страны</li></a>
+            <a href="#about"><li>О нас</li></a>
+        <a href="#about"><li>Преимущества</li></a>
+         <a href="#contacts"><li>Контакты</li></a>
+        <i class="fa-solid fa-cart-shopping" style="color:white;font-size:23px" onclick="OpenWindow()"></i>
+        </ul>   
+    </nav>
+    </div>
+    <div class="cartproduct"  id="openWindow">
+        <div class="closeWindow" style="display:flex;justify-content:left;float: left;">
+            <button class="close" onclick="CloseWindow()">Закрыть</button>
+        </div>
+        <h2>Ваша корзина</h2>
+        <h3><span id="count">0</span></h3>
+        <button onclick="OpenOrder()" class="openorder">Оформить заказ</button>
+        <div class="confirmation" id="confirmation"style="display:none;justify-content:center;align-items:center;flex-direction:column;padding:19px;gap:14px;">
+            <input type="text" placeholder="Введите имя" id="name">
+            <input type="email" placeholder="Введите email" id="email">
+            <input type="email" placeholder="Повторите email" id="emailsecond">
+            <input type="tel" placeholder="Телефон" id="telephone">
+            <button class="openorder"onclick="MakeOrder()" >Подтвердить заказ</button>
+        </div>  
+    </div>
+    <main>
+        <div class="text" id="text">
+            <h1 style="color:goldenrod;font-size:57px;width:680px">Арабкие ароматы <br>
+            на каждый день</h1>
+            <p style="color:white;font-size:26px;">Откройте для себя роскошь восточной парфюмерии. <br>Натуральные масла. Стойкие ароматы. Оригинальное качество.</p>
+            <button  class="calalog-perfume" onclick="window.location.href='#catalog'">Смотреть каталог</button>
+        </div>
+    </main>
+    <h1 style="text-align:center;font-size:47px">Рекомендуемые духи</h1>
+    <div class="blocks">    
+        <a href="index.html"><div class="blocks-perfume"style="color:black">
+            Все
+        </div></a>
+        <a href="man.html"><div class="blocks-perfume"style="background-color:black;color:white">
+            Мужские
+        </div></a>
+        <a href="woman.html"><div class="blocks-perfume" style="color:black">
+            Женские
+        </div></a>
+        <a href="unisex.html"><div class="blocks-perfume" style="color:black">
+            Унисекс 
+        </div></a>
+    </div><br><br>
+    <section id="catalog">
+        <div class="perfume">
+            <img style="width:90%;height:357px"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnuowxoK4eHz3-wFTwNjALDjjpFLvCrIohlZfbQlO4pLk4AbXv896bwNnf&s=10"alt="perfume">
+            <h1>Fakhar</h1>
+            <h2>14 993 ₸</h2>
+            <h2  style="color:gold">★★★★★</h2> 
+            <div class="button">
+                <button class="add" onclick="AddtoCard('Fakhar', 14993)">Добавить в корзину</button>
+            </div>
+        </div>
+        <div class="perfume">
+            <img style="width:90%;height:357px"src="https://ir.ozone.ru/s3/multimedia-1-0/c400/13552162812.jpg"alt="perfume">
+            <h1>Ahmed</h1>
+            <h2>11 000 ₸</h2>
+            <h2  style="color:gold">★★★★★</h2> 
+            <div class="button">
+                <button class="add" onclick="AddtoCard('Ahmed', 11000)">Добавить в корзину</button>
+            </div>
+        </div><div class="perfume">
+            <img style="width:90%;height:357px"src="https://www.ambrer.ru/images/all/11/17373/big/img_10.jpg"alt="perfume">
+            <h1>Dubai Sheikh</h1>
+            <h2>7 200 ₸</h2>
+            <h2  style="color:gold">★★★★★</h2>
+            <div class="button">
+                <button class="add"onclick="AddtoCard('Dubai Sheikh', 7200)">Добавить в корзину</button>
+            </div> 
+        </div>  
+    </section><br><br>
+    <section>
+        <div class="perfume">
+            <img style="width:90%;height:355px"src="https://enigma.md/upload/iblock/b76/oexs6oo66nm4mii7qfgiqct2iyb9knts.jpg" alt="perfume">
+            <h1>Al Fareed</h1>   
+            <h2> 12 000 ₸</h2>
+            <h2  style="color:gold">★★★★★</h2>
+            <div class="button">
+                <button class="add" onclick="AddtoCard('Al Fareed', 12000)">Добавить в корзину</button>
+            </div> 
+        </div>
+        <div class="perfume">
+            <img style="width:90%;height:355px"src="data:image/webp;base64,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"alt="perfume">
+            <h1>Blue</h1>
+            <h2>27 986 ₸</h2>
+            <h2 style="color:gold">★★★★★</h2>
+            <div class="button">
+                <button class="add">Добавить в корзину</button>
+            </div>
+        </div>
+        <div class="perfume">
+            <img style="width:90%;height:355px"src="https://i.letu.ru/common/img/pim/2025/04/AUX_31845a3d-727b-433c-9336-de7d7ca50e3b.jpg">
+            <h1>Black</h1>
+            <h2>19 000 ₸</h2>
+            <h2 style="color:gold">★★★★★</h2>
+            <div class="button">
+                <button class="add">Добавить в корзину</button>
+            </div>
+        </div>
+    </section><br><br>
+    <div class="discount">
+        <div class="info">
+            <h1>Скидка до 20% на избранные ароматы</h1>
+            <h1>Специальные цены на восточную парфюмерию</h1>
+            <h1>Выберите свой восточный аромат по специальной цене.</h1>
+        </div>
+        <div class="button">
+        <button class="discount-choose" onclick="window.location.href='#catalog'">Смотреть скидку</button>
+        </div>
+    </div>
+    <div class="main"id="about">
+        <div class="image">
+            <img  style="height:467px;width:445px;"src="https://mir-vostoka.kz/image/cache/catalog/parfyumernaya-voda-asad-elixir-ot-lattafa-100-ml-268x285.jpg">
+        </div>
+        <div class="about">
+            <h1 style="font-size:35px;text-align: center;color:gold">О Нас</h1>
+            <h3 style="font-size:35px;text-align: center; color:white">AttarLab — восточная парфюмерия с особым характером</h3>
+            <h3 style="font-size:25px;text-align: center;color:white;width:1200px">Мы предлагаем оригинальные восточные ароматы, созданные для тех,
+        кто ценит качество, стойкость и уникальные композиции.
+        В нашем каталоге представлены мужские, женские и унисекс ароматы
+        на любой вкус.</h3>
+        <h3 style="font-size:25px;text-align: center;width:1200px;color:white">В каталоге AttarLab вы найдете мужские, женские и унисекс ароматы
+    на любой вкус — от лёгких и свежих композиций до насыщенных,
+    глубоких и восточных ароматов. Мы стремимся сделать выбор парфюмерии
+    простым и удобным, предлагая разнообразный ассортимент и доступные цены.</h3>
+        </div>
+    </div>
+    <div class="countries" id="countries">
+        <h1 style="text-align:center;font-size:42px">🌍 Страны, из которых представлены ароматы</h1>
+        <div class="flags-countries">
+        <div class="flags">
+           <img style="height:190px;width:375px"src="https://microless.com/cdn/products/53c96e7c112f80ba08d95c5bf40769a3-hi.jpg"> 
+           <h1 style="text-align: center;">ОАЭ</h1>
+           <h2 style="width:355px;text-align: center;">Страна, где восточная культура сочетается с современным стилем жизни.</h2>        
+        </div>
+        <div class="flags">
+           <img style="height:190px;width:375px"src="https://media.istockphoto.com/id/2214361066/ru/%D0%B2%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F/%D1%84%D0%BB%D0%B0%D0%B3-%D1%81%D0%B0%D1%83%D0%B4%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B9-%D0%B0%D1%80%D0%B0%D0%B2%D0%B8%D0%B8-%D0%B2%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BD%D1%8B%D0%B9-%D1%80%D0%B0%D0%B7%D0%B2%D0%B5%D0%B2%D0%B0%D1%8E%D1%89%D0%B8%D0%B9%D1%81%D1%8F-%D1%84%D0%BE%D0%BD-%D1%84%D0%BB%D0%B0%D0%B3%D0%B0-%D0%B2%D1%8B%D1%81%D0%BE%D0%BA%D0%BE%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.jpg?s=612x612&w=0&k=20&c=xysVTRtdHZfsegM1LpARqkPW2i12UPcnYvS0lc9BPFo=">
+           <h1 style="text-align: center;">Саудовская аравия</h1>
+           <h2 style="width:355px;text-align: center;">Богатое культурное наследие и древние арабские традиции.</h2>
+        </div>
+        <div class="flags">
+           <img style="height:190px;width:375px"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJP-PE5TDTjfjhyim5iMowvN-pWhmF6d7CvKx-n2BdEXfV24GcnEn_aQg&s=10">
+           <h1 style="text-align:center">Турция</h1>
+           <h2 style="width:355px;text-align: center;">Уникальное сочетание европейской и восточной культуры.</h2>
+        </div>
+        <div class="flags">
+           <img style="height:190px;width:375px"src="https://st3.depositphotos.com/1252160/12787/i/450/depositphotos_127872182-stock-photo-flag-of-qatar.jpg">
+           <h1 style="text-align:center">Катар</h1>
+           <h2 style="width:355px;text-align: center;">Роскошные композиции и традиции арабской парфюмерии.</h2>
+        </div>
+    </div>  
+    <div class="form-news">
+    <form>
+            <div class="substraction">
+            <h4 style="font-size:23px;color:white">Подпишитесь на новости</h4>
+            <p style="font-size:23px;color:white">Узнавайте первыми о новых коллекциях.</p>
+            </div>
+        <input type="email" placeholder="Напишите email"id="emailwork"class="email">
+        <input type="button" value="Подписаться"class="button-subscribe" onclick="subscribe()">
+    </form>
+    </div><br>
+    <footer>
+        <div class="footer" id="contacts">
+            <h1 style="color:white;text-align: center;">Конакты</h1>
+            <h3 style="color:white;text-align: center;font-size:27px;">📍 Алматы, Казахстан</h3>
+            <a href="tel:8 777  298 96 01"><p style="text-align: center;font-size:25px;color:white">📞 8 777 298 96 01</p></a>
+            <a href="mailto: info@AttarLab.kz"><p style="color:white;text-align: center;font-size:27px;">✉ info@AttarLab.kz</p></a>
+            <p style="color:white;text-align: center;font-size:27px;">Пн–Сб: 09:00–21:00</p>
+            <h1 style="color:white;font-size:25px;text-align: center;">© 2026 AttarLab. Все права защищены. </h1>        
+        </div>  
+    </footer>
+    </body>
+</html>

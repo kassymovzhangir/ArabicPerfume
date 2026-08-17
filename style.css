@@ -1,0 +1,247 @@
+
+body{
+    margin:0;
+    padding:0;
+    left:0;
+    right:0;
+    background:transparent;
+    animation:webpage 1s ease-in-out;
+}
+@keyframes webpage{
+    from{
+        opacity:0;
+    }
+    to{
+      opacity:1;  
+    }
+}
+.header{
+    background:rgb(0, 0, 101);
+    height:90px;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    gap:145px;
+    position:sticky;    
+    top:0%;
+}
+.logo{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+nav{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+ul li{
+    color:white;
+    font-size:31px;
+    display:inline;
+    margin:9px;
+}
+main{
+    background-image:url("image.png");
+    height:787px;
+    width:100%;
+    background-size:cover;
+  background-position:center;
+}
+.text{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction:column;
+    padding-right:956px;
+    padding-top:120px;
+    gap:24px;
+}
+.calalog-perfume{
+    background:gold;
+    border:4px solid gold;
+    height:55px;
+    width:245px;
+    font-size:23px;
+    margin-right:390px;
+    border-radius:24px;
+}
+.blocks{
+    display:flex;
+justify-content:center;
+gap:24px;
+}
+.blocks-perfume{
+    height:55px;
+    width:145px;    
+    background:rgb(188, 188, 188);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border:3px solid black;
+    border-radius:34px;
+    font-size:21px;     
+}
+section{
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    gap:24px;
+}
+.perfume{
+    background:white;
+    height:606px;
+    width:426px;
+    box-shadow:2px 15px 15px rgb(77, 77, 77);
+    border-radius:23px;
+    overflow:hidden;
+}
+.perfume:hover{
+    transform: translateY(-10px);
+    transition:.2s ease-in-out;
+}
+.button{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.add{
+    background:rgb(0, 0, 101);
+    height:45px;
+    width:60%;
+    color:white;
+    font-size:21px;
+    border:none;
+    border-radius:23px;
+}
+.add:hover{
+    background:gold;
+}
+.discount{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:gold;
+    gap:145px;
+}
+.discount-choose{
+    background:white;
+    height:98px;
+    width:234px;
+    font-size:21px;
+    border:none;
+    border-radius:34px;
+}
+button{
+    cursor:pointer;
+}
+.main{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:145px;
+    background:rgb(61, 61, 61);
+    padding-top:30px;
+    height:578px;
+}
+.flags-countries{
+    display:flex;
+    justify-content: center;
+    gap:45px;
+}
+.names{
+    display:flex;
+    justify-content: center;
+    align-items: center;        
+    gap:215px;
+}
+.namesfrom{
+    display:flex;
+    justify-content: center;
+    align-items: center;        
+    gap:215px;
+}
+.form-news{
+    background-color: rgb(52, 52, 52);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding:22px;
+}
+form{
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    border:3px solid gold;
+    padding:4px;
+    gap:22px;
+    border-radius: 23px;
+}
+.email{
+    height:45px;
+    width:256px;
+}
+.button-subscribe{
+    height:45px;
+    width:193px;
+    background:gold;
+    border:none;
+}
+input{
+    font-size:23px;
+}
+.footer{
+    padding:5px;
+    background:rgb(0, 0, 80);
+    height:376px;
+}
+a{
+    text-decoration:none;
+    color:white;
+}
+html{
+    scroll-behavior:smooth;
+}
+i{
+    cursor:pointer;
+}
+.cartproduct{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(0, 0, 113);
+    flex-direction:column;
+    height:700px;
+    width:500px;
+    left:0%;
+    right:0%;
+    position:fixed;
+    margin: auto;
+    color:gold;
+    border:3px solid gold;
+    border-radius:15px;
+    display:none;
+}
+.openorder{
+    height:55px;
+    width:345px;
+    background:gold;
+    border:none;
+    font-size:24px;
+    border-radius:11px;
+}
+input{
+    border-radius:11px;
+    width:220px;
+    height:55px;
+    font-size:25px;
+}
+.close{
+    height:25px;
+    width:125px;
+    background:gold;
+    border:none;
+    margin:6px;
+    font-size:24px;
+    border-radius:11px;
+}
